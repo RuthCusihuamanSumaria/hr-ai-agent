@@ -1,0 +1,36 @@
+# Dependencias
+node_modules/
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+env/
+
+# Build outputs
+dist/
+build/
+
+# Environment
+.env
+*.env.local
+
+# Base de datos y uploads
+backend/data/
+backend/uploads/
+*.db
+
+# Logs
+*.log
+logs/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Docker
+.dockerignore
