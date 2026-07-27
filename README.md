@@ -190,6 +190,9 @@ Email de contacto → Agendamiento de entrevista
 ```
 
 ---
+## 🤖 Demo del Agente
+
+http://localhost:5173/chat
 
 ## 📄 Licencia
 
